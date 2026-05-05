@@ -1,0 +1,2 @@
+source C:/Control/buck_open_loop/build/gdbinit/symbols
+source C:/Control/buck_open_loop/build/gdbinit/connect
